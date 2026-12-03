@@ -64,9 +64,15 @@ Có Hub thì không cài lại. Chưa có và là lần cài đầu của Dhamma
 3. Mã dùng chung theo đặc tả dữ liệu chung của DhammaWare.
 4. Tên gói theo mã thành viên: `dhammakey-*`, `sampajanna-*`, `dhammapatha-*`, `dhammasadda-*`.
 
+## Cách ghi tên thành viên
+
+Mỗi thành viên chỉ ghi ngắn gọn tên mình là thành viên của DhammaWare, ví dụ: "Sampajañña™ là thành viên của DhammaWare." Không kể thêm mô tả dài dòng. Phía dưới là dòng bản quyền.
+
+Tên sản phẩm có dấu ™ khi ghi trong văn bản công khai (Sampajañña™). Quy ước này áp dụng cho mọi thành viên sau này.
+
 ## Thành viên
 
 | Mã | Tên | Nền | Trạng thái |
 |---|---|---|---|
 | `dhammakey` | DhammaKey | Windows, macOS, Linux | Đang dùng; tờ khai chờ bản dựng có ghi |
-| `sampajanna` | Sampajañña | Windows, macOS (Linux chỉ thử CI) | Có lõi tờ khai và trạng thái; bộ cài chờ duyệt |
+| `sampajanna` | Sampajañña™ | Windows, macOS (Linux chỉ thử CI) | Có lõi tờ khai và trạng thái; bộ cài chờ duyệt |
